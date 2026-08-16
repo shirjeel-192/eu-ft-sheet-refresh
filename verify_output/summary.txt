@@ -1,0 +1,13 @@
+EU F&T local verifier run
+Generated: 2026-08-16T02:26:53.762Z
+
+Raw rows fetched from API:      1586
+Open (after filters):           364
+Forthcoming (after filters):    281
+Dropped: cascade/competitive:   108
+Dropped: past deadline:         833
+Elapsed (s):                    87
+
+Endpoint: https://api.tech.ec.europa.eu/search-api/prod/rest/search
+Query filters: status IN [open, forthcoming] AND frameworkProgramme exists
+Client-side: drop URL~/(competitive-calls-cs|cascade-fund)/ AND deadline<today
